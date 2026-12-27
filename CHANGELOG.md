@@ -16,7 +16,9 @@ This project adheres to
     _Security_ in case of vulnerabilities.
  -->
 
-## [Unreleased](https://github.com/o1-labs/o1js/compare/3.1.1...HEAD)
+## [Unreleased](https://github.com/o1-labs/o1js/compare/a2d4e61cf...HEAD)
+
+## [3.1.2](https://github.com/o1-labs/o1js/compare/ff6c201b...a2d4e61cf) - 2026-12-27
 
 ### Fixed
 
